@@ -1,0 +1,17 @@
+{
+  "reference_sha256": "1e7562545f27798d6b25acb910621e10aae674446fc3f6764c203d70d1f3fe3b",
+  "model_sha256": "fd0dfcc0c1b8d5da18351d09d7ee4c73818884bc1ba1534555c9ac7be835fe5c",
+  "selection_sha256": "4b14b83558c805b4240a96be33d630dbf2a10877b11569e2b759996904b38006",
+  "source_sha256": "f70ad8bbc22d0bd318973f5873bd37ffe3468df81a42d0106036cf15fae502f0",
+  "primary": "Expanded Logistic Regression, nine HK1 variables; threshold chosen on expanded Y3",
+  "comparators": [
+    "Always negative",
+    "GPA only logistic regression",
+    "Random Forest: 300 trees, min_samples_leaf=12"
+  ],
+  "comparison_selection": "Fixed comparators, maximum F1 on Y3. No model reselection.",
+  "new_draw_seed": 641130,
+  "new_year": "Y5",
+  "new_population": 7500,
+  "is_synthetic": true
+}

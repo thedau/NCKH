@@ -1,0 +1,59 @@
+# Ignore everything non-essential (local caches, private PII, raw data, reproduction scripts, prep notes)
+.pytest_cache/
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+tmp/
+scripts/
+.venv/
+venv/
+AGENTS.md
+TOM_TAT_KET_QUA_DE_TAI.md
+*student_id_mapping*
+
+# ------------------------------------------------------------------
+# research/ — ONLY runnable Web Demo & ICTU anonymizer (no reproduction scripts)
+# ------------------------------------------------------------------
+research/*
+!research/semester_warning/
+research/semester_warning/*
+!research/semester_warning/dashboard.py
+!research/semester_warning/semester_demo.py
+!research/semester_warning/launch.py
+!research/semester_warning/check_demo.py
+
+!research/ictu_onboarding/
+research/ictu_onboarding/*
+!research/ictu_onboarding/prepare_ictu_dataset.py
+!research/ictu_onboarding/test_prepare_ictu.py
+
+!research/oulad/
+research/oulad/*
+!research/oulad/bootstrap.py
+
+# ------------------------------------------------------------------
+# outputs/ — ONLY frozen model & data needed to run the Web Demo
+# (Official Word, PDF & Slide are placed directly at the repository root)
+# ------------------------------------------------------------------
+outputs/*
+
+!outputs/GIA_LAP_DU_BAO_HK2_30000/
+outputs/GIA_LAP_DU_BAO_HK2_30000/*
+!outputs/GIA_LAP_DU_BAO_HK2_30000/HK1_du_bao_HK2.csv
+!outputs/GIA_LAP_DU_BAO_HK2_30000/HK2_doi_chieu_nhan.csv
+!outputs/GIA_LAP_DU_BAO_HK2_30000/ket_qua.json
+!outputs/GIA_LAP_DU_BAO_HK2_30000/logistic_mo_phong.joblib
+!outputs/GIA_LAP_DU_BAO_HK2_30000/selection_frozen.json
+
+!outputs/tong_ket_HK1_HK2_30000/
+outputs/tong_ket_HK1_HK2_30000/*
+!outputs/tong_ket_HK1_HK2_30000/MO_DEMO.cmd
+!outputs/tong_ket_HK1_HK2_30000/requirements.txt
+!outputs/tong_ket_HK1_HK2_30000/so_sanh.csv
+!outputs/tong_ket_HK1_HK2_30000/canh_bao_2_tang.json
+!outputs/tong_ket_HK1_HK2_30000/nguong_doi_chieu.json
+!outputs/tong_ket_HK1_HK2_30000/protocol.json
+!outputs/tong_ket_HK1_HK2_30000/mau_nhap_HK1.csv
+!outputs/tong_ket_HK1_HK2_30000/Y5_mo_phong.csv
+!outputs/tong_ket_HK1_HK2_30000/Y5_doi_chieu.csv

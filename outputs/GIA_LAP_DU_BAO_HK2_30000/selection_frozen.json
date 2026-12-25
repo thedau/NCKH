@@ -1,0 +1,30 @@
+{
+  "model": "Logistic Regression",
+  "features": [
+    "gpa_hk1",
+    "gpa_tich_luy_hk1",
+    "thay_doi_gpa_hk1",
+    "tc_dang_ky_hk1",
+    "tc_truot_hk1",
+    "ty_le_tc_truot_hk1",
+    "tc_no_cuoi_hk1",
+    "tc_tich_luy_hk1",
+    "canh_bao_hk1_mo_phong"
+  ],
+  "threshold": 0.35429976696826826,
+  "seed": 641127,
+  "addition_seed": 641129,
+  "replication_seed": 641130,
+  "population_by_year": 7500,
+  "primary_rows": 30000,
+  "threshold_selection": "Maximum validation F1",
+  "train_years": [
+    "Y1",
+    "Y2"
+  ],
+  "validation_year": "Y3",
+  "test_year": "Y4",
+  "target": "canh_bao_hk2_mo_phong",
+  "is_synthetic": true,
+  "reference_sha256": "1e7562545f27798d6b25acb910621e10aae674446fc3f6764c203d70d1f3fe3b"
+}
